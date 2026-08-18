@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Q2 – Student Admission</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><div class="logo">WebTech</div><div><a href="index.html">Home</a><a href="q1.html">Q1</a><a href="q2.html">Q2</a><a href="q3.html">Q3</a><a href="q4.html">Q4</a><a href="q5.html">Q5</a></div></nav>
+<div class="container"><h1>Student Admission Form</h1><p>Responsive HTML5/CSS3 admission form</p>
+<form onsubmit="event.preventDefault();alert('Application submitted successfully!')">
+<fieldset><legend>Personal Details</legend>
+<label>Full Name<input type="text" required placeholder="Enter full name"></label>
+<label>Email<input type="email" required placeholder="student@example.com"></label>
+<label>Phone<input type="tel" pattern="[0-9]{10}" required placeholder="10-digit number"></label>
+<label>Date of Birth<input type="date" required></label>
+<label>Gender</label><div class="inline"><label><input type="radio" name="g"> Male</label><label><input type="radio" name="g"> Female</label><label><input type="radio" name="g"> Other</label></div>
+</fieldset>
+<fieldset><legend>Academic Details</legend>
+<label>Course<select required><option value="">Select Course</option><option>B.E. Computer Science</option><option>B.E. AI & Machine Learning</option><option>B.Tech Information Technology</option></select></label>
+<label>12th Mark (%)<input type="number" min="0" max="100" step=".01"></label><label>Joining Month<input type="month"></label>
+</fieldset>
+<fieldset><legend>Documents and Preferences</legend>
+<label>Upload Photo<input type="file" accept="image/*"></label>
+<label>Favorite Color<input type="color" value="#0e7490"></label>
+<label>Address<textarea rows="4"></textarea></label>
+<label><input type="checkbox" required> I confirm that the information is correct.</label>
+</fieldset>
+<button type="submit">Submit Application</button> <button type="reset">Reset</button>
+</form>
+<h2>Media Elements</h2><p>Image, video and audio elements can be added to this admission page. The form itself demonstrates multiple HTML5 input types.</p>
+</div><footer>Question 2</footer></body></html>

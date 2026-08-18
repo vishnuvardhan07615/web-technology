@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Q4 – Grade Calculator</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><div class="logo">WebTech</div><div><a href="index.html">Home</a><a href="q1.html">Q1</a><a href="q2.html">Q2</a><a href="q3.html">Q3</a><a href="q4.html">Q4</a><a href="q5.html">Q5</a></div></nav>
+<div class="container"><h1>Student Grade Calculator</h1><p>Enter marks for five subjects.</p>
+<form onsubmit="calculateGrade(event)">
+<div class="grid"><label>Subject 1<input id="m1" type="number" min="0" max="100" required></label><label>Subject 2<input id="m2" type="number" min="0" max="100" required></label><label>Subject 3<input id="m3" type="number" min="0" max="100" required></label><label>Subject 4<input id="m4" type="number" min="0" max="100" required></label><label>Subject 5<input id="m5" type="number" min="0" max="100" required></label></div>
+<button type="submit">Calculate Result</button></form><div id="result" class="result"></div>
+</div><footer>Question 4</footer>
+<script>
+function calculateGrade(event){
+event.preventDefault();
+const marks=[1,2,3,4,5].map(i=>Number(document.getElementById('m'+i).value));
+let total=0; for(let mark of marks) total+=mark;
+const average=total/5; let grade;
+if(average>=90) grade='A+'; else if(average>=80) grade='A'; else if(average>=70) grade='B'; else if(average>=60) grade='C'; else if(average>=50) grade='D'; else grade='F';
+const status=marks.every(mark=>mark>=40)?'PASS':'FAIL';
+document.getElementById('result').innerHTML='<b>Total:</b> '+total+'/500<br><b>Average:</b> '+average.toFixed(2)+'<br><b>Grade:</b> '+grade+'<br><b>Status:</b> '+status;
+}
+</script></body></html>
